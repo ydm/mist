@@ -1,3 +1,5 @@
+
+
 # Mist
 
 [sad]: ## "that's a joke"
@@ -24,7 +26,7 @@ Want to waste some resources? Say no more:
 (return (fib 0xBAD))
 ```
 
-Public contracts most likely would include a `dispatcher`:
+Public contracts most likely would include a `dispatch`:
 
 ```Lisp
 (defvar *balances*    (mapping address uint256))
